@@ -95,6 +95,7 @@ a{color:inherit}
 .art-table th{font-family:var(--mono);font-weight:400;font-size:.75rem;text-transform:uppercase;text-align:left;color:var(--ink-3)}
 .art-table th,.art-table td{padding:10px 16px;border-bottom:1px solid var(--line-soft);vertical-align:top}
 .art-table tr:last-child td{border-bottom:0}
+.art-table td code{overflow-wrap:anywhere}
 
 /* ---------- related / feed ---------- */
 .more-sec{margin-top:6rem;padding-bottom:6rem}
