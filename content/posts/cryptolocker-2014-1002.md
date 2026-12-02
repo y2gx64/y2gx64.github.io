@@ -1,5 +1,5 @@
 ---
-title: "Ransom:Win32/Cryptolocker!exe"
+title: "Ransom:Win32/Cryptolocker!exe (Cryptolocker_2014.exe)"
 description: "A 257,024-byte 32-bit .NET executable with a header timestamp of 20 January 2014 that identifies itself as CryptoLocker. It differs from the native-code September 2013 build, so it is treated as a sample that uses the CryptoLocker name, not as a confirmed member of the original family."
 authors: [Y2GX64]
 category: Malware Analysis

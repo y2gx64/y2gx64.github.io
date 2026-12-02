@@ -1,5 +1,5 @@
 ---
-title: "MSBuild-hosted Python loader in a GTA V DLSS booster archive"
+title: "RAT:Win32/Unknown!exe (GTA V.exe)"
 description: "A 252,312-byte 64-bit .NET Framework 4.0 executable named `GTA V.exe`, shipped in `build_2026-11-13.zip` (11.1 MB, 47 entries) beside `Updater.proj` and a bundled Python 3.13 runtime. Its .NET module name is `MSBuild.exe`, its PE header timestamp is 24 June 2022 (can be altered), and it carries a Microsoft Authenticode certificate table that Windows reports as not valid. No earlier build or related family is named in the evidence."
 authors: [Y2GX64]
 category: Malware Analysis
