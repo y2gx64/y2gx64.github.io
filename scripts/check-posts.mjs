@@ -5,8 +5,8 @@ import matter from "gray-matter";
 
 const DIR = path.join(process.cwd(), "content/posts");
 const H2 = ["Summary", "Concepts used in this sample", "High-level overview", "Indicators of compromise",
-  "Execution flow", "Reverse engineering notes", "Detection", "MITRE ATT&CK", "Confidence and limits", "References"];
-const OPTIONAL = new Set(["Reverse engineering notes", "References"]);
+  "Execution flow", "Reverse engineering notes", "Detection", "MITRE ATT&CK", "Confidence and limits", "Glossary", "References"];
+const OPTIONAL = new Set(["Reverse engineering notes", "Glossary", "References"]);
 const IOC = ["Files", "Registry", "Mutexes", "Command lines", "Network", "Packet correlation", "Cross-run consistency", "Other indicators"];
 const IOC_REQUIRED = IOC.slice(0, 5);
 const STATUS = new Set(["Dropped", "Downloaded", "Modified", "Pre-existing"]);

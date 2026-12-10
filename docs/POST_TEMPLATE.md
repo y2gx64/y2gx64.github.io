@@ -34,7 +34,8 @@ Opening italic line (before `## Summary`): analysis date, and what the post re-c
 | 7 | `## Detection` | Bullets by data source: file, registry, process, network. YARA goes here. |
 | 8 | `## MITRE ATT&CK` | Table: Tactic, Technique, Evidence. Mark analyst mappings that are not in the sandbox's matrix. End with the techniques deliberately not tagged. |
 | 9 | `## Confidence and limits` | Bold run-in paragraphs in this order: `**Observed.**`, `**From the code only.**` (when relevant), `**Inferred.**`, `**Not established.**`. Then `### Corrections to earlier reports` (table) when an earlier report existed. A closing italic `*Sources: ...*` line is allowed. |
-| 10 | `## References` | Links used. Omit only if there are none. |
+| 10 | `## Glossary` | Table: Term, Meaning. The technical terms this post uses, with general meanings. |
+| 11 | `## References` | Links used. Omit only if there are none. |
 
 No numbered H2s, no other H2 names. Per-step detail belongs in H3s.
 

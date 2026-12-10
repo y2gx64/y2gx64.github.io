@@ -109,4 +109,9 @@ None observed.
 | Earlier report | What the data shows |
 |---|---|
 
+## Glossary
+
+| Term | Meaning |
+|---|---|
+
 ## References

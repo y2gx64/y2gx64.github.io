@@ -1,5 +1,5 @@
 ---
-title: "Backdoor:Win32/Unknown!ps1"
+title: "Backdoor:Win32/Unknown!ps1 (Playstation 5 vault indexer)"
 description: "A 69-byte PowerShell script (command1.ps1). Later stages are PowerShell and C# source, a 68,096-byte x64 DLL built with MinGW, and an 808,960-byte x64 executable with PDB name boavest.pdb and header timestamp 31 October 2026 09:14:26 (can be altered). The chain is associated with the GitHub repository huddaiami-rgb/playstation-vault-indexer. No earlier build or related family is named in the evidence."
 authors: [Y2GX64]
 category: Malware Analysis
