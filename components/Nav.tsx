@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { useRouter } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 
 type L = { key: string; label: string; href: string };
 
@@ -16,6 +16,7 @@ export function Mark() {
 
 export default function Nav({ links: LINKS, github, rss }: { links: L[]; github: string; rss: string }) {
   const router = useRouter();
+  const path = usePathname();
   const [open, setOpen] = useState(false);
   const [menu, setMenu] = useState(false);
   const ref = useRef<HTMLSpanElement>(null);
@@ -36,7 +37,7 @@ export default function Nav({ links: LINKS, github, rss }: { links: L[]; github:
   }, [router]);
 
   const items = LINKS.map((l) => (
-    <Link key={l.key} href={l.href}><span className="k">[{l.key}]</span><span className="w">{l.label}</span></Link>
+    <Link key={l.key} href={l.href} className={(l.href === "/" ? path === "/" : path.startsWith(l.href)) ? "on" : undefined}><span className="k">[{l.key}]</span><span className="w">{l.label}</span></Link>
   ));
   return (
     <nav className="nav">
