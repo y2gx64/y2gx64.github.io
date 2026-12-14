@@ -1,5 +1,5 @@
 ---
-title: "Win32 loader with an XOR-encrypted, self-hollowed downloader"
+title: "RAT:Win32/Unknown!exe_winhost32(Winhost32.exe)"
 description: A 32-bit Windows GUI executable of 86016 bytes, Microsoft linker 9.0, header timestamp 2016-08-11 14:13:45 UTC (a value that can be altered). Version information names SynSoft, Corporation. and the original file name WDlÌDgYmZNwgKt.exe. The embedded second stage is a 20480-byte PE32 file dated 2016-08-10 17:22:42 UTC. No relation to earlier builds or families was established.
 authors: [Y2GX64]
 category: Malware Analysis
